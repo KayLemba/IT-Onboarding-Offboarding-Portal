@@ -1,0 +1,40 @@
+.statusCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--bg-card);
+  border: 1.5px solid;
+  border-radius: var(--radius-lg);
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  max-width: 680px;
+  box-shadow: var(--shadow);
+}
+.statusDot { width: 10px; height: 10px; border-radius: 50%; margin-top: 4px; flex-shrink: 0; }
+.statusTitle { font-size: 14px; font-weight: 600; color: var(--text-primary); margin-bottom: 3px; }
+.statusSub   { font-size: 12px; color: var(--text-secondary); }
+
+.tabs { display: flex; gap: 4px; margin-bottom: 20px; background: var(--bg-tertiary); padding: 4px; border-radius: var(--radius-lg); width: fit-content; }
+.tabBtn { padding: 7px 18px; border-radius: var(--radius); border: none; background: transparent; color: var(--text-muted); font-size: 13px; font-weight: 500; cursor: pointer; transition: all 0.15s; font-family: var(--font); }
+.tabBtn:hover { color: var(--text-primary); }
+.activeTab { background: var(--bg-card); color: var(--text-primary); font-weight: 600; box-shadow: var(--shadow); }
+
+.card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px 24px; box-shadow: var(--shadow); }
+.cardTitle { font-family: var(--font-heading); font-size: 15px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: var(--text-primary); margin-bottom: 6px; }
+.cardSub { font-size: 12px; color: var(--text-secondary); margin-bottom: 14px; line-height: 1.6; }
+.cardSub code { background: var(--bg-tertiary); padding: 1px 5px; border-radius: 4px; font-size: 12px; color: var(--accent); }
+.code { background: var(--bg-tertiary); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; font-size: 12px; color: var(--text-secondary); overflow-x: auto; line-height: 1.8; white-space: pre; font-family: 'Courier New', monospace; display: block; margin-top: 8px; }
+
+.inviteRow { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+
+.table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.table th { padding: 8px 12px; text-align: left; font-size: 10px; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; color: var(--text-muted); border-bottom: 1px solid var(--border); }
+.table td { padding: 11px 12px; border-bottom: 1px solid var(--border); color: var(--text-secondary); }
+.table tr:last-child td { border-bottom: none; }
+.table tr:hover td { background: var(--bg-secondary); }
+.roleName { font-weight: 600 !important; color: var(--text-primary) !important; }
+
+.sqlFileList { display: flex; flex-direction: column; gap: 10px; }
+.sqlFile { display: flex; align-items: flex-start; gap: 14px; padding: 12px 14px; background: var(--bg-secondary); border-radius: var(--radius); }
+.fileName { font-family: 'Courier New', monospace; font-size: 12px; color: var(--accent); flex-shrink: 0; }
+.fileDesc { font-size: 12px; color: var(--text-secondary); }
